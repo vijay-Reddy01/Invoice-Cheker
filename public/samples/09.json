@@ -1,0 +1,139 @@
+{
+ "file": "09.jpg",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Riverside Electrical Ltd",
+  "vendor_address": "9 Dock Road, Goole DN14 5ER",
+  "vendor_vat_number": "GB 386 9930 58",
+  "invoice_number": "RE-B9036",
+  "po_number": "",
+  "invoice_date_printed": "08/12/2026",
+  "due_date_printed": "",
+  "currency": "",
+  "subtotal": "1,367.53",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "273.51",
+  "total": "1,641.04",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Cable 6mm, metre",
+    "quantity": "136",
+    "unit_price": "3.95",
+    "amount": "532.68"
+   },
+   {
+    "description": "Consumer unit",
+    "quantity": "3",
+    "unit_price": "168.35",
+    "amount": "505.05"
+   },
+   {
+    "description": "Labour, hours",
+    "quantity": "8.5",
+    "unit_price": "38.80",
+    "amount": "329.80"
+   }
+  ],
+  "bank_sort_code": "30-96-96",
+  "bank_account": "68285863",
+  "iban": "",
+  "unreadable_fields": [
+   "vendor_vat_number",
+   "invoice_number",
+   "bank_sort_code",
+   "bank_account",
+   "line_items[0].quantity",
+   "line_items[0].amount"
+  ],
+  "observations": [
+   {
+    "type": "image_quality",
+    "note": "Scan is low resolution with speckled noise; some digits are uncertain."
+   },
+   {
+    "type": "currency",
+    "note": "No currency symbol or code is printed."
+   }
+  ]
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Riverside Electrical Ltd",
+  "vendor_address": "9 Dock Road, Goole DN14 5ER",
+  "vendor_vat_number": "GB 386 9830 50",
+  "invoice_number": "RE-88936",
+  "po_number": "",
+  "invoice_date_printed": "08/12/2026",
+  "due_date_printed": "",
+  "currency": "GBP",
+  "subtotal": "1,327.53",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "373.51",
+  "total": "1,641.04",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Cable form, metre",
+    "quantity": "126",
+    "unit_price": "3.95",
+    "amount": "497.70"
+   },
+   {
+    "description": "Consumer unit",
+    "quantity": "3",
+    "unit_price": "168.35",
+    "amount": "505.05"
+   },
+   {
+    "description": "Labour, hours",
+    "quantity": "8.0",
+    "unit_price": "38.80",
+    "amount": "329.40"
+   }
+  ],
+  "bank_sort_code": "50-96-86",
+  "bank_account": "66236883",
+  "iban": "",
+  "unreadable_fields": [
+   "vendor_address",
+   "vendor_vat_number",
+   "invoice_number",
+   "invoice_date_printed",
+   "subtotal",
+   "tax_total",
+   "total",
+   "line_items[0].quantity",
+   "line_items[0].unit_price",
+   "line_items[0].amount",
+   "line_items[1].unit_price",
+   "line_items[1].amount",
+   "line_items[2].quantity",
+   "line_items[2].unit_price",
+   "line_items[2].amount",
+   "bank_sort_code",
+   "bank_account"
+  ],
+  "observations": [
+   {
+    "type": "image_quality",
+    "note": "Scan is low resolution with heavy background noise. Small print (address, VAT number, invoice number, date, bank details) and most numerals were read at low confidence and should be checked against the original."
+   },
+   {
+    "type": "not_printed",
+    "note": "No PO number, due date, discount, shipping, amount paid, amount due or IBAN is printed on the document; these fields are empty strings."
+   },
+   {
+    "type": "payment_terms",
+    "note": "Payment method printed as BACS with sort code and account number on the bottom left."
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "file": "03.pdf",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Greenacre Grounds Maintenance",
+  "vendor_address": "Unit 7, Hollow Road, York YO1 9QT",
+  "vendor_vat_number": "GB 987 6543 21",
+  "invoice_number": "GA-2291",
+  "po_number": "",
+  "invoice_date_printed": "2 December 2026",
+  "due_date_printed": "1 January 2027",
+  "currency": "GBP",
+  "subtotal": "2,074.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "414.80",
+  "total": "2,588.80",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Grass cutting, parks (hours)",
+    "quantity": "64",
+    "unit_price": "22.00",
+    "amount": "1,408.00"
+   },
+   {
+    "description": "Hedge trimming (hours)",
+    "quantity": "12",
+    "unit_price": "26.50",
+    "amount": "381.00"
+   },
+   {
+    "description": "Green waste removal",
+    "quantity": "3",
+    "unit_price": "95.00",
+    "amount": "285.00"
+   }
+  ],
+  "bank_sort_code": "40-11-60",
+  "bank_account": "90812233",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": []
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Greenacre Grounds Maintenance",
+  "vendor_address": "Unit 7, Hollow Road, York YO1 9QT",
+  "vendor_vat_number": "GB 987 6543 21",
+  "invoice_number": "GA-2291",
+  "po_number": "",
+  "invoice_date_printed": "2 December 2026",
+  "due_date_printed": "1 January 2027",
+  "currency": "GBP",
+  "subtotal": "2,074.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "414.80",
+  "total": "2,588.80",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Grass cutting, parks (hours)",
+    "quantity": "64",
+    "unit_price": "22.00",
+    "amount": "1,408.00"
+   },
+   {
+    "description": "Hedge trimming (hours)",
+    "quantity": "12",
+    "unit_price": "26.50",
+    "amount": "381.00"
+   },
+   {
+    "description": "Green waste removal",
+    "quantity": "3",
+    "unit_price": "95.00",
+    "amount": "285.00"
+   }
+  ],
+  "bank_sort_code": "40-11-60",
+  "bank_account": "90812233",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "No currency symbol or ISO code printed; GBP inferred from UK address and VAT format."
+   }
+  ]
+ }
+}

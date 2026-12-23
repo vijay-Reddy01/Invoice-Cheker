@@ -1,0 +1,114 @@
+{
+ "file": "04.jpg",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "K. Osei Plumbing & Heating",
+  "vendor_address": "22 Canal Street, Hull HU2 8LN",
+  "vendor_vat_number": "",
+  "invoice_number": "0093",
+  "po_number": "",
+  "invoice_date_printed": "28.11.26",
+  "due_date_printed": "",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "",
+  "total": "418.75",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Boiler repair, Elm House",
+    "quantity": "1",
+    "unit_price": "240.00",
+    "amount": "240.00"
+   },
+   {
+    "description": "Replacement pump",
+    "quantity": "1",
+    "unit_price": "118.75",
+    "amount": "118.75"
+   },
+   {
+    "description": "Call out",
+    "quantity": "1",
+    "unit_price": "60.00",
+    "amount": "60.00"
+   }
+  ],
+  "bank_sort_code": "07-22-18",
+  "bank_account": "55019283",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "correction",
+    "note": "Printed total 418.75 is struck through by hand."
+   },
+   {
+    "type": "handwriting",
+    "note": "Handwritten '478.75' with initials 'JK' below the struck total."
+   }
+  ]
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "K. Osei Plumbing & Heating",
+  "vendor_address": "22 Canal Street, Hull HU2 8LN",
+  "vendor_vat_number": "",
+  "invoice_number": "0093",
+  "po_number": "",
+  "invoice_date_printed": "28.11.26",
+  "due_date_printed": "",
+  "currency": "GBP",
+  "subtotal": "",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "",
+  "total": "418.75",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Boiler repair, Elm House",
+    "quantity": "1",
+    "unit_price": "240.00",
+    "amount": "240.00"
+   },
+   {
+    "description": "Replacement pump",
+    "quantity": "1",
+    "unit_price": "118.75",
+    "amount": "118.75"
+   },
+   {
+    "description": "Call out",
+    "quantity": "1",
+    "unit_price": "60.00",
+    "amount": "60.00"
+   }
+  ],
+  "bank_sort_code": "07-22-18",
+  "bank_account": "55019283",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "correction",
+    "note": "Printed TOTAL 418.75 is struck through. Printed figure kept as total per rule."
+   },
+   {
+    "type": "handwriting",
+    "note": "Blue ink handwritten figure 478.75 with initials JK beside the struck total. Not used as total."
+   },
+   {
+    "type": "other",
+    "note": "No currency symbol or ISO code printed; GBP inferred from UK address."
+   }
+  ]
+ }
+}

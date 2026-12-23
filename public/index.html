@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice check</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Invoice check</h1>
+    <p>Demonstration only. Use made-up invoices: the free AI service may keep and review what you upload.</p>
+  </header>
+  <main>
+    <section class="bar">
+      <label class="file">Upload an invoice (PDF or photo, max 3 MB)
+        <input id="file" type="file" accept="application/pdf,image/jpeg,image/png,image/webp">
+      </label>
+      <label>Or try a sample
+        <select id="sample"><option value="">Choose…</option></select>
+      </label>
+      <label>Access code (if asked)
+        <input id="code" type="password" autocomplete="off">
+      </label>
+    </section>
+    <p id="message" role="status"></p>
+    <section id="review" hidden>
+      <div id="document"></div>
+      <div id="result">
+        <div id="banner" role="status"></div>
+        <ul id="flags"></ul>
+        <form id="fields"></form>
+        <h2>Line items</h2>
+        <div class="scroll"><table id="lines"></table></div>
+        <div id="decision">
+          <label id="reasonBox" hidden>Reason for overriding the block (recorded)
+            <input id="reason">
+          </label>
+          <label class="tick"><input type="checkbox" id="compared"> I have compared these fields with the document</label>
+          <button type="button" id="approve" disabled>Approve and record</button>
+          <p id="why"></p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Approved register</h2>
+      <p>Used to catch duplicates and changed bank details. Stored in this browser only.</p>
+      <div class="scroll"><table id="register"></table></div>
+      <button type="button" id="export">Download approved (CSV)</button>
+      <label class="file">Import paid invoices (CSV: vendor, invoice_number, invoice_date, total, currency, bank)
+        <input id="import" type="file" accept=".csv,text/csv">
+      </label>
+      <button type="button" id="clear">Clear register</button>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

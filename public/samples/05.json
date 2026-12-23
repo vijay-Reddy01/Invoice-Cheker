@@ -1,0 +1,94 @@
+{
+ "file": "05.pdf",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Lumen Licht GmbH",
+  "vendor_address": "Hafenstrasse 12, 20457 Hamburg",
+  "vendor_vat_number": "DE 811 234 567",
+  "invoice_number": "R-2026/0562",
+  "po_number": "",
+  "invoice_date_printed": "05/11/2026",
+  "due_date_printed": "05/12/2026",
+  "currency": "EUR",
+  "subtotal": "10.660,00",
+  "discount": "",
+  "shipping": "340,00",
+  "tax_total": "0,00",
+  "total": "11.000,00",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "LED street lantern head",
+    "quantity": "8",
+    "unit_price": "1.245,00",
+    "amount": "9.960,00"
+   },
+   {
+    "description": "Mounting bracket",
+    "quantity": "8",
+    "unit_price": "87,50",
+    "amount": "700,00"
+   }
+  ],
+  "bank_sort_code": "",
+  "bank_account": "",
+  "iban": "DE89 3704 0044 0532 0130 00",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "Printed: 'All amounts in EUR. Reverse charge applies.' Document heading is 'RECHNUNG'."
+   }
+  ]
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Lumen Licht GmbH",
+  "vendor_address": "Hafenstrasse 12, 20457 Hamburg",
+  "vendor_vat_number": "DE 811 234 567",
+  "invoice_number": "R-2026/0562",
+  "po_number": "",
+  "invoice_date_printed": "05/11/2026",
+  "due_date_printed": "05/12/2026",
+  "currency": "EUR",
+  "subtotal": "10.660,00",
+  "discount": "",
+  "shipping": "340,00",
+  "tax_total": "0,00",
+  "total": "11.000,00",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "LED street lantern head",
+    "quantity": "8",
+    "unit_price": "1.245,00",
+    "amount": "9.960,00"
+   },
+   {
+    "description": "Mounting bracket",
+    "quantity": "8",
+    "unit_price": "87,50",
+    "amount": "700,00"
+   }
+  ],
+  "bank_sort_code": "",
+  "bank_account": "",
+  "iban": "DE89 3704 0044 0532 0130 00",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "Printed: All amounts in EUR. Reverse charge applies."
+   },
+   {
+    "type": "other",
+    "note": "Document title is RECHNUNG (German for invoice). Carriage 340,00 is recorded as shipping."
+   }
+  ]
+ }
+}

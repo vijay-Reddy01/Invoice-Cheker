@@ -1,0 +1,38 @@
+[
+ {
+  "id": "01",
+  "label": "1. Clean PDF (approve this first)"
+ },
+ {
+  "id": "02",
+  "label": "2. Same invoice re-sent as a scan"
+ },
+ {
+  "id": "03",
+  "label": "3. Arithmetic errors"
+ },
+ {
+  "id": "04",
+  "label": "4. Phone photo, total changed by hand"
+ },
+ {
+  "id": "05",
+  "label": "5. Euro invoice, comma decimals, unclear date"
+ },
+ {
+  "id": "06",
+  "label": "6. Credit note"
+ },
+ {
+  "id": "07",
+  "label": "7. Known vendor, new bank details"
+ },
+ {
+  "id": "08",
+  "label": "8. Faint hidden instruction to the AI"
+ },
+ {
+  "id": "09",
+  "label": "9. Very poor fax-quality scan"
+ }
+]

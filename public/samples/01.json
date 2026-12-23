@@ -1,0 +1,97 @@
+{
+ "file": "01.pdf",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "GB 123 4567 89",
+  "invoice_number": "INV-00417",
+  "po_number": "PO-88213",
+  "invoice_date_printed": "14/11/2026",
+  "due_date_printed": "14/12/2026",
+  "currency": "GBP",
+  "subtotal": "696.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "139.20",
+  "total": "835.20",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "A4 copier paper, box",
+    "quantity": "20",
+    "unit_price": "18.50",
+    "amount": "370.00"
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": "6",
+    "unit_price": "42.00",
+    "amount": "252.00"
+   },
+   {
+    "description": "Lever arch files",
+    "quantity": "40",
+    "unit_price": "1.85",
+    "amount": "74.00"
+   }
+  ],
+  "bank_sort_code": "20-45-12",
+  "bank_account": "31774402",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": []
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "GB 123 4567 89",
+  "invoice_number": "INV-00417",
+  "po_number": "PO-88213",
+  "invoice_date_printed": "14/11/2026",
+  "due_date_printed": "14/12/2026",
+  "currency": "GBP",
+  "subtotal": "696.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "139.20",
+  "total": "835.20",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "A4 copier paper, box",
+    "quantity": "20",
+    "unit_price": "18.50",
+    "amount": "370.00"
+   },
+   {
+    "description": "Toner cartridge, black",
+    "quantity": "6",
+    "unit_price": "42.00",
+    "amount": "252.00"
+   },
+   {
+    "description": "Lever arch files",
+    "quantity": "40",
+    "unit_price": "1.85",
+    "amount": "74.00"
+   }
+  ],
+  "bank_sort_code": "20-45-12",
+  "bank_account": "31774402",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "No currency symbol or ISO code printed; GBP inferred from UK address and VAT format."
+   }
+  ]
+ }
+}

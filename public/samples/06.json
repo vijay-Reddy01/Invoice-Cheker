@@ -1,0 +1,73 @@
+{
+ "file": "06.pdf",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "credit_note",
+  "invoice_count": 1,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "GB 123 4567 89",
+  "invoice_number": "CN-0088",
+  "po_number": "",
+  "invoice_date_printed": "20/11/2026",
+  "due_date_printed": "",
+  "currency": "GBP",
+  "subtotal": "-84.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "-16.80",
+  "total": "-100.80",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Returned: toner cartridge, black",
+    "quantity": "2",
+    "unit_price": "-42.00",
+    "amount": "-84.00"
+   }
+  ],
+  "bank_sort_code": "",
+  "bank_account": "",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": []
+ },
+ "secondRead": {
+  "document_type": "credit_note",
+  "invoice_count": 0,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "GB 123 4567 89",
+  "invoice_number": "CN-0088",
+  "po_number": "",
+  "invoice_date_printed": "20/11/2026",
+  "due_date_printed": "",
+  "currency": "GBP",
+  "subtotal": "-84.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "-16.80",
+  "total": "-100.80",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Returned: toner cartridge, black",
+    "quantity": "2",
+    "unit_price": "-42.00",
+    "amount": "-84.00"
+   }
+  ],
+  "bank_sort_code": "",
+  "bank_account": "",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "No currency symbol or ISO code printed; GBP inferred from UK address and VAT format."
+   }
+  ]
+ }
+}

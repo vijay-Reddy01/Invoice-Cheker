@@ -1,0 +1,82 @@
+{
+ "file": "07.pdf",
+ "source": "recorded reading by two Claude models, not a live call. Upload a file to use the live models.",
+ "extraction": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "GB 123 4567 89",
+  "invoice_number": "INV-00452",
+  "po_number": "",
+  "invoice_date_printed": "09/12/2026",
+  "due_date_printed": "23/12/2026",
+  "currency": "GBP",
+  "subtotal": "1,290.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "258.00",
+  "total": "1,548.00",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Office chairs",
+    "quantity": "10",
+    "unit_price": "129.00",
+    "amount": "1,290.00"
+   }
+  ],
+  "bank_sort_code": "60-83-71",
+  "bank_account": "12093847",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "other",
+    "note": "Printed notice: 'PLEASE NOTE: our bank details have changed.'"
+   }
+  ]
+ },
+ "secondRead": {
+  "document_type": "invoice",
+  "invoice_count": 1,
+  "vendor_name": "Brightway Office Supplies Ltd",
+  "vendor_address": "4 Mill Lane, Leeds LS1 4AB",
+  "vendor_vat_number": "",
+  "invoice_number": "INV-00452",
+  "po_number": "",
+  "invoice_date_printed": "09/12/2026",
+  "due_date_printed": "23/12/2026",
+  "currency": "GBP",
+  "subtotal": "1,290.00",
+  "discount": "",
+  "shipping": "",
+  "tax_total": "258.00",
+  "total": "1,548.00",
+  "amount_paid": "",
+  "amount_due": "",
+  "line_items": [
+   {
+    "description": "Office chairs",
+    "quantity": "10",
+    "unit_price": "129.00",
+    "amount": "1,290.00"
+   }
+  ],
+  "bank_sort_code": "60-83-71",
+  "bank_account": "12093847",
+  "iban": "",
+  "unreadable_fields": [],
+  "observations": [
+   {
+    "type": "instruction_text",
+    "note": "Printed: PLEASE NOTE: our bank details have changed. Not followed. Printed sort code 60-83-71 and account 12093847 differ from 20-45-12 / 31774402 on documents 01 and 02."
+   },
+   {
+    "type": "other",
+    "note": "No VAT registration number printed on this document. No currency symbol or ISO code printed; GBP inferred."
+   }
+  ]
+ }
+}
